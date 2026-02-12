@@ -334,8 +334,7 @@ class _WishCardState extends State<WishCard> {
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  if (wishItem.productUrl != null &&
-                      wishItem.productUrl!.isNotEmpty)
+                  if (wishItem.productUrl != null && wishItem.productUrl!.isNotEmpty)
                     ElevatedButton.icon(
                       onPressed: () async {
                         if (!await launchUrl(Uri.parse(wishItem.productUrl!))) {
@@ -354,6 +353,15 @@ class _WishCardState extends State<WishCard> {
                         elevation: 0,
                       ),
                     ),
+                  ElevatedButton(
+                    onPressed: () {},
+                    style: ElevatedButton.styleFrom(
+                      foregroundColor: Colors.blueGrey,
+                      backgroundColor: Colors.blueGrey.shade50,
+                      elevation: 0,
+                    ),
+                    child: const Icon(Icons.bookmark_border, size: 18),
+                  ),
                 ],
               ),
             ],
