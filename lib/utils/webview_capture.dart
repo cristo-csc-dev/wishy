@@ -130,7 +130,7 @@ class _WebViewCaptureState extends State<WebViewCapture> {
             child: InAppWebView(
               initialUrlRequest: URLRequest(
                 url: WebUri(
-                  widget.initialUrl!,
+                  widget.initialUrl,
                 ),
               ),
               // Configuración inicial para permitir zoom y scroll fluido

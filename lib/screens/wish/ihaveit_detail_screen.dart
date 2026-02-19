@@ -9,7 +9,7 @@ import 'package:url_launcher/url_launcher.dart';
 class IHaveItDetailScreen extends StatelessWidget {
   final DocumentReference<Map<String, dynamic>> claimRef;
 
-  const IHaveItDetailScreen({Key? key, required this.claimRef}) : super(key: key);
+  const IHaveItDetailScreen({super.key, required this.claimRef});
 
   @override
   Widget build(BuildContext context) {

@@ -14,7 +14,7 @@ class IHaveItScreen extends StatefulWidget {
   final String? sourceUserId; // owner of the original wishlist
   final String? wishItemName;
 
-  const IHaveItScreen({Key? key, this.wishListId, this.wishItemId, this.sourceUserId, this.wishItemName}) : super(key: key);
+  const IHaveItScreen({super.key, this.wishListId, this.wishItemId, this.sourceUserId, this.wishItemName});
 
   @override
   State<IHaveItScreen> createState() => _IHaveItScreenState();

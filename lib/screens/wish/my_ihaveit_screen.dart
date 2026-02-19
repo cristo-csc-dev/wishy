@@ -5,7 +5,7 @@ import 'package:wishy/auth/user_auth.dart';
 import 'package:go_router/go_router.dart';
 
 class MyIHaveItScreen extends StatelessWidget {
-  const MyIHaveItScreen({Key? key}) : super(key: key);
+  const MyIHaveItScreen({super.key});
 
 @override
   Widget build(BuildContext context) {

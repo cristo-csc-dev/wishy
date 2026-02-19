@@ -4,7 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:wishy/auth/user_auth.dart';
 import 'package:wishy/dao/user_dao.dart';
 import 'package:wishy/utils/message_utils.dart';
-import 'create_user_screen.dart'; // Importa la nueva pantalla de creación
+// Importa la nueva pantalla de creación
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});

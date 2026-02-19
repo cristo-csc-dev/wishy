@@ -6,7 +6,6 @@ import 'package:url_launcher/url_launcher.dart';
 import 'package:wishy/models/wish_list.dart';
 import 'package:wishy/dao/wish_list_dao.dart';
 import 'package:wishy/screens/wish/i_have_it_screen.dart';
-import 'package:wishy/utils/webview_capture.dart';
 
 class WishCard extends StatefulWidget {
   final WishItem wishItem;

@@ -42,11 +42,11 @@ class _CreateEditListScreenState extends State<CreateEditListScreen> {
       _isLoading = true;
     });
     var contacts = await UserDao().getAcceptedContacts();
-    WishList? wishList = null;
+    WishList? wishList;
     if(widget.wishListId != null) {
       final doc = await WishlistDao().getWishlistById(widget.wishListId!);
       wishList = WishList.fromFirestore(doc);
-      final data = doc.data() as Map<String, dynamic>?;
+      final data = doc.data();
       if (data != null && data.containsKey('icon')) {
         _selectedIconCodePoint = data['icon'];
       }

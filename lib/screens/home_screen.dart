@@ -239,7 +239,7 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
-  _getDrawerHeader(User? user) {
+  UserAccountsDrawerHeader _getDrawerHeader(User? user) {
     return UserAccountsDrawerHeader(
       accountName: Text(user?.displayName ?? "Nombre de Usuario"),
       accountEmail: Text(user?.email ?? ""),
